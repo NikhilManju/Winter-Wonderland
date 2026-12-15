@@ -8,15 +8,37 @@ The project focuses on creating an immersive seasonal environment through real-t
 
 ---
 
+## Live Demo
+
+Experience Winter Wonderland:
+
+**[Visit Winter Wonderland](https://winter-wonderland-3d.netlify.app/)**
+
+---
+
+## Screenshots
+
+### Main Scene
+
+![Winter Wonderland Main Scene](screenshots/main-scene.png)
+
+### Christmas Tree
+
+![Winter Wonderland Christmas Tree](screenshots/christmas-tree.png)
+
+---
+
 ## Features
 
 ### 3D Environment
+
 - Cinematic night sky with a glowing moon and stars.
 - Layered mountain scenery with atmospheric depth.
 - Snow-covered ground and winter environment.
 - Dynamic lighting with warm and cool lighting contrast.
 
 ### Christmas Tree
+
 - Seven-tier 3D Christmas tree.
 - Golden spiral garland and decorative ornaments.
 - Multicoloured animated LED lights.
@@ -25,6 +47,7 @@ The project focuses on creating an immersive seasonal environment through real-t
 - Christmas presents surrounding the tree.
 
 ### Weather and Environmental Animation
+
 - Continuous animated snowfall.
 - Dynamic wind gusts.
 - Snow accumulation across individual tree branches.
@@ -32,12 +55,14 @@ The project focuses on creating an immersive seasonal environment through real-t
 - Animated branch movement responding to wind.
 
 ### Christmas Animations
+
 - Animated Santa Claus and reindeer sleigh.
 - Rudolph with a glowing red nose.
 - Fireworks illuminating the night sky.
 - Animated lighting and atmospheric effects.
 
 ### Responsive Experience
+
 - Adaptive camera framing for different screen sizes.
 - Desktop and mobile viewport support.
 
@@ -120,6 +145,10 @@ Winter-Wonderland/
 │   ├── main-backup.js
 │   └── main-before-fade.js
 │
+├── screenshots/
+│   ├── main-scene.png
+│   └── christmas-tree.png
+│
 ├── index.html
 ├── style.css
 ├── script.js
@@ -149,6 +178,10 @@ The project was developed to explore:
 **M Nikhil Manju Acharya**
 
 GitHub: [@NikhilManju](https://github.com/NikhilManju)
+
+Project Repository: [Winter-Wonderland](https://github.com/NikhilManju/Winter-Wonderland)
+
+Live Website: [winter-wonderland-3d.netlify.app](https://winter-wonderland-3d.netlify.app/)
 
 ---
 
