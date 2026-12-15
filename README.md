@@ -16,18 +16,6 @@ Experience Winter Wonderland:
 
 ---
 
-## Screenshots
-
-### Main Scene
-
-![Winter Wonderland Main Scene](screenshots/main-scene.png)
-
-### Christmas Tree
-
-![Winter Wonderland Christmas Tree](screenshots/christmas-tree.png)
-
----
-
 ## Features
 
 ### 3D Environment
