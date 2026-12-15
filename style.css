@@ -1,0 +1,97 @@
+
+/* ======================================================
+   WINTER WONDERLAND
+   3D CINEMATIC CHRISTMAS EXPERIENCE
+   ====================================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+body {
+    min-height: 100vh;
+    min-height: 100dvh;
+
+    background: #030817;
+
+    color: white;
+
+    font-family: Georgia, 'Times New Roman', serif;
+}
+
+/* ======================================================
+   THREE.JS SCENE
+   ====================================================== */
+
+#winter-scene {
+    position: fixed;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    overflow: hidden;
+
+    z-index: 0;
+}
+
+#winter-scene canvas {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+}
+
+/* ======================================================
+   SIGNATURE
+   ====================================================== */
+
+.signature {
+    position: absolute;
+
+    bottom: 18px;
+
+    width: 100%;
+
+    text-align: center;
+
+    color: rgba(220, 235, 255, 0.6);
+
+    font-family: Arial, sans-serif;
+
+    font-size: 11px;
+
+    letter-spacing: 2px;
+
+    pointer-events: none;
+
+    z-index: 2;
+}
+
+/* ======================================================
+   RESPONSIVENESS
+   ====================================================== */
+
+@media (max-width: 480px) {
+
+    .signature {
+        font-size: 9px;
+        bottom: 12px;
+    }
+}
+
+@media (max-height: 600px) {
+
+    .signature {
+        bottom: 8px;
+    }
+}
